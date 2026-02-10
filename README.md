@@ -1,2 +1,2 @@
 # SistemaControlTareas
-Proyecto formativo para la gestión y control de tareas de un equipo de desarrollo de software.
+Actualización realizada en la rama de desarrollo para evidenciar el trabajo colaborativo del proyecto.
